@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0 - UE5.4",
+	"FriendlyName": "Network Mode Blueprints",
+	"Description": "Blueprint nodes to identify network mode",
+	"Category": "Blueprints",
+	"CreatedBy": "Noa Second",
+	"CreatedByURL": "https://noasecond.com",
+	"DocsURL": "https://noasecond.com",
+	"MarketplaceURL": "https://noasecond.com",
+	"SupportURL": "https://noasecond.com",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "NetworkModeBlueprints",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
