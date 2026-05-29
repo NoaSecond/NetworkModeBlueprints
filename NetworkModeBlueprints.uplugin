@@ -7,9 +7,10 @@
 	"Category": "Blueprints",
 	"CreatedBy": "Noa Second",
 	"CreatedByURL": "https://noasecond.com",
-	"DocsURL": "https://noasecond.com",
-	"MarketplaceURL": "https://noasecond.com",
-	"SupportURL": "https://noasecond.com",
+	"DocsURL": "https://github.com/NoaSecond/NetworkModeBlueprints/blob/main/README.md",
+	"MarketplaceURL": "https://www.fab.com/listings/3c9b575f-389f-40ee-bc12-72790",
+	"SupportURL": "https://github.com/NoaSecond/NetworkModeBlueprints",
+	"EngineVersion": "5.4.0",
 	"CanContainContent": false,
 	"IsBetaVersion": false,
 	"IsExperimentalVersion": false,
@@ -18,7 +19,8 @@
 		{
 			"Name": "NetworkModeBlueprints",
 			"Type": "Runtime",
-			"LoadingPhase": "Default"
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [ "Win64", "Mac", "Linux" ]
 		}
 	]
 }
