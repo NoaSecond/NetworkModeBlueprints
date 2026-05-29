@@ -1,3 +1,4 @@
+// Copyright Noa Second 2026. All Rights Reserved.
 #include "NetworkModeUtils.h"
 #include "Engine/World.h"
 #include "GameFramework/PlayerController.h"

@@ -1,3 +1,4 @@
+// Copyright Noa Second 2026. All Rights Reserved.
 using UnrealBuildTool;
 
 public class NetworkModeBlueprints : ModuleRules
