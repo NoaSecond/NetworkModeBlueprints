@@ -1,8 +1,8 @@
 {
 	"FileVersion": 3,
 	"Version": 1,
-	"VersionName": "1.0.0 - UE5.4",
-	"EngineVersion": "5.4",
+	"VersionName": "1.0.0 - UE5.7",
+	"EngineVersion": "5.7",
 	"FriendlyName": "Network Mode Blueprints",
 	"Description": "Blueprint nodes to identify network mode",
 	"Category": "Networking",
